@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>상품 소개</h1>
+  <form action="" method="">
+    <img src="./../store.jpg" alt="상품사진" width="150" height="150">
+    <ul>
+      <li>상품명 : 덕수궁 문화상품</li>
+      <li>가격 : 50,000원</li>
+      <li>제조사 : 국가유산진흥원</li>
+      <li>재고 : 있음</li>
+    </ul>
+    <a href="">상품 상세보기</a><br>
+    <a href="">구매하기</a><br>
+
+    <fieldset>
+      <legend>상품 만족도 조사</legend>
+      <label for="name">이름 </label>
+      <input type="text" id="name" value=""><br>
+
+      <br><legend>구매 만족도</legend>
+      <input type="radio" name="excelent" id="buy" value="매우 만족">
+      <label for="buy">매우 만족</label>
+
+      <input type="radio" name="good" id="buy" value="만족">
+      <label for="buy">만족</label>
+      
+      <input type="radio" name="soso" id="buy" value="보통">
+      <label for="buy">보통</label><br>
+      
+
+      <br><label for="color">구매 색상</label>
+      <select name="color" id="color">
+      <option value="white">화이트</option>
+      <option value="black">블랙</option><br>
+      </select>
+
+      <br><input type="checkbox" name="riding" id="gift" value="선물포장">
+      <label for="gift">선물포장</label>
+      
+      <input type="checkbox" name="riding" id="quick" value="빠른배송">
+      <label for="quick">빠른배송</label><br>
+
+
+
+    <br><textarea name="comments" id="comments" cols="50" rows="5" placeholder="상품 후기를 작성해주세요"></textarea>
+
+    <br><button type="submit">후기등록</button>
+
+      
+    </fieldset>
+
+    <!-- 서울, 대전, 대구, 부산-->
+
+    <h3>배송 지역 선택</h3>
+
+    <select name="field" id="field">
+    <option value="대구">대구</option>
+    <option value="서울">서울</option>
+    <option value="대전">대전</option>
+    <option value="부산">부산</option>
+    </select>
+
+    
+<table border="1" cellspacing="0" style="text-align: center;">
+    <thead>
+      <p>관련 상품</p>
+      <tr>
+        <th>사진</th>
+        <th>상품명</th>
+        <th>가격</th>
+        <th>구매</th>
+      </tr>
+    </thead>
+        <tbody>
+      <tr>
+        <td rowspan=><img src="./../stor.jpg">문화상품</td>
+        <td><a href="https://www.naver.com">네이버</a></td>
+        <td>50,000원</td>
+        <td><a href="">구매</a></td>
+      </tr>
+
+    </tbody>
+
+  </table>
+
+
+
+  </form>
+</body>
+</html>
